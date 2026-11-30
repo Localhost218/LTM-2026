@@ -1,7 +1,6 @@
-package UDP;
+package code.UDP;
 
 import java.net.*;
-import java.io.*;
 
 public class UDP_DataType_MaxCuaSoTruot {
     public static void main(String[] args) throws Exception {

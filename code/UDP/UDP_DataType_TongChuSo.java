@@ -1,6 +1,5 @@
-package UDP;
+package code.UDP;
 
-import java.io.*;
 import java.net.*;
 
 public class UDP_DataType_TongChuSo {

@@ -7,7 +7,7 @@ import java.net.Socket;
 
 public class TCP_Byte_SoLonThuHai {
     static final int PORT = 2206;
-    static final String HOST = "36.50.135.242";
+    static final String HOST = "localhost";
     static final String STUDENT_CODE = "B23DCCN465";
     static final String QUESTION_CODE = "ErncJF6t";
     static final int TIMEOUT_MS = 5000;

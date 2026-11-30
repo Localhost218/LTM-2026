@@ -1,7 +1,6 @@
-package UDP;
+package code.UDP;
 
 import java.net.*;
-import java.io.*;
 
 public class UDP_String_LoaiBoKyTuTrongChuoi {
     public static void main(String[] args) throws Exception {

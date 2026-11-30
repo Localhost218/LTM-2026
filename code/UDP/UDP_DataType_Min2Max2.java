@@ -1,7 +1,6 @@
-package UDP;
+package code.UDP;
 
 import java.net.*;
-import java.io.*;
 import java.util.*;
 
 public class UDP_DataType_Min2Max2 {

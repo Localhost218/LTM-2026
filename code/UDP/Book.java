@@ -1,4 +1,4 @@
-package UDP;
+package code.UDP;
 
 import java.io.Serializable;
 

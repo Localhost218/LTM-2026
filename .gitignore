@@ -1,8 +1,11 @@
 /WS&RMI/mavenproject1/target/
-/WS/nbproject/private/
-/WS/build/
-/WS/dist/
-/SOAP/nbproject/private/
-/SOAP/build/
-/RMI/nbproject/private/
-/RMI/build/
+/code/WS/nbproject/private/
+/code/WS/build/
+/code/WS/dist/
+/code/SOAP/nbproject/private/
+/code/SOAP/build/
+/code/RMI/nbproject/private/
+/code/RMI/build/
+
+# sandbox build output
+/sandbox/out/
